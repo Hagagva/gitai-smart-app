@@ -3,11 +3,11 @@ plugins {
 }
 
 android {
-    namespace 'com.gitai.smartapp'
+    namespace 'com.gitai.act'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.gitai.smartapp"
+        applicationId "com.gitai.act"
         minSdk 24
         targetSdk 34
         versionCode 1
